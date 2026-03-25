@@ -9,4 +9,4 @@ Detta är våran messageboard, som man kan använda för att prata med personer 
 5. Daniel Adlouni: JS/ allmän hjälp
 ## Andra gruppers medlemmar som hjälpt
 Mohsen Heidari: Gjorde en feature som låter användaren logga in på hemsidan, som sedan blir till en user i firebase.
-Adam Timrell:
+Adam Timrell: La till en kallprats del och använde weather API för att visa användarens väder.
