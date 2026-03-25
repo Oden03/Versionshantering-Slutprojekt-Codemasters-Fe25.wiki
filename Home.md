@@ -8,3 +8,4 @@ Anwel Shareef: HTML
 Salma Alharastani: JS
 Daniel Adlouni: JS/ allmän hjälp
 ## Andra gruppers medlemmar som hjälpt
+Mohsen Heidari: Gjorde en feature som låter användaren logga in på hemsidan, som sedan blir till en user i firebase.
