@@ -12,4 +12,4 @@ Detta är våran messageboard, som man kan använda för att prata med personer 
 * Adam Timrell: La till en kallprats del och använde weather API för att visa användarens väder.
 * David Brolin: La till kategorier och en sorterare/filter.
 * Ali Hammadi: Gjorde en google translate knapp och en cooldown på att skicka meddelanden, för att förhindra spamm.
-* Jenny Hangso Johansen: Skapade en like knapp på alla messages.
+* Jenny Hangso Johansen: Skapade en like knapp på alla messages, plus en delete knapp.
