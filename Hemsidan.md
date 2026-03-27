@@ -4,4 +4,8 @@ Planen var att göra en väldigt simpel messageboard, men det blev lite mer komp
 Väldigt rough...
 <img width="1152" height="720" alt="Projekt skiss 3" src="https://github.com/user-attachments/assets/30ea1c1a-9855-4714-bbae-957689570a53" />
 Efter detta har vi lite idéer på vad som skulle kunna vara på hemsidan som features. 
-<img width="1152" height="720" alt="Projekt skiss 2" src="https://github.com/user-attachments/assets/a5e01589-0536-4816-ba4b-fcfc9ad0e77c" />
+* Like knapp.
+* Dark mode.
+* Animation av något slag? Kanske när skicka trycks på, eller när den dyker upp på hemsidan?
+* Något vid sidorna(kanske)?
+
