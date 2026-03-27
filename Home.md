@@ -13,3 +13,4 @@ Detta är våran messageboard, som man kan använda för att prata med personer 
 * David Brolin: La till kategorier och en sorterare/filter.
 * Ali Hammadi: Gjorde en google translate knapp och en cooldown på att skicka meddelanden, för att förhindra spamm.
 * Jenny Hangso Johansen: Skapade en like knapp på alla messages, plus en delete knapp.
+* Elin Kristiansson: Gjorde en emote feature.
